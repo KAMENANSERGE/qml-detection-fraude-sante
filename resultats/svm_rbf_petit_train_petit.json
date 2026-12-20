@@ -1,0 +1,9 @@
+{
+  "modele": "SVM RBF petit_train petit",
+  "jeu_de_test": "petit",
+  "rappel": 0.725,
+  "precision": 0.2339,
+  "f1": 0.3537,
+  "auc_roc": 0.8204,
+  "auc_pr": 0.3988
+}

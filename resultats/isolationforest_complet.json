@@ -1,0 +1,9 @@
+{
+  "modele": "IsolationForest complet",
+  "jeu_de_test": "complet",
+  "rappel": 0.2391,
+  "precision": 0.2313,
+  "f1": 0.2351,
+  "auc_roc": 0.7702,
+  "auc_pr": 0.1988
+}

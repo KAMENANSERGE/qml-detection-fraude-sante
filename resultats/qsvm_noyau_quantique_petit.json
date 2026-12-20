@@ -1,0 +1,9 @@
+{
+  "modele": "QSVM noyau quantique petit",
+  "jeu_de_test": "petit",
+  "rappel": 0.75,
+  "precision": 0.2609,
+  "f1": 0.3871,
+  "auc_roc": 0.847,
+  "auc_pr": 0.4593
+}

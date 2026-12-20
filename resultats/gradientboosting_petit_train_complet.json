@@ -1,0 +1,9 @@
+{
+  "modele": "GradientBoosting petit_train complet",
+  "jeu_de_test": "complet",
+  "rappel": 0.6566,
+  "precision": 0.1193,
+  "f1": 0.202,
+  "auc_roc": 0.774,
+  "auc_pr": 0.1856
+}

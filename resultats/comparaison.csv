@@ -1,0 +1,10 @@
+modele,jeu_de_test,rappel,precision,f1,auc_roc,auc_pr
+GradientBoosting petit_train complet,complet,0.6566,0.1193,0.202,0.774,0.1856
+GradientBoosting petit_train petit,petit,0.725,0.2231,0.3412,0.7749,0.3254
+GradientBoosting train_complet complet,complet,0.1077,0.4706,0.1753,0.8533,0.3032
+IsolationForest complet,complet,0.2391,0.2313,0.2351,0.7702,0.1988
+IsolationForest petit,petit,0.3,0.3429,0.32,0.7607,0.3065
+QSVM noyau quantique petit,petit,0.75,0.2609,0.3871,0.847,0.4593
+SVM RBF petit_train complet,complet,0.734,0.1418,0.2377,0.8228,0.2274
+SVM RBF petit_train petit,petit,0.725,0.2339,0.3537,0.8204,0.3988
+VQC 4 qubits petit,petit,0.725,0.2589,0.3816,0.8178,0.2948

@@ -1,0 +1,9 @@
+{
+  "modele": "IsolationForest petit",
+  "jeu_de_test": "petit",
+  "rappel": 0.3,
+  "precision": 0.3429,
+  "f1": 0.32,
+  "auc_roc": 0.7607,
+  "auc_pr": 0.3065
+}

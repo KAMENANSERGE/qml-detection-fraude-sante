@@ -1,0 +1,9 @@
+{
+  "modele": "VQC 4 qubits petit",
+  "jeu_de_test": "petit",
+  "rappel": 0.725,
+  "precision": 0.2589,
+  "f1": 0.3816,
+  "auc_roc": 0.8178,
+  "auc_pr": 0.2948
+}
